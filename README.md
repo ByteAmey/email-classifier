@@ -2,28 +2,32 @@
 
 # 📧 Email Spam Classifier
 
-**Paste an email and find out whether it's spam or ham.**
+### Spam or ham? Paste an email and find out.
 
-![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688?logo=fastapi&logoColor=white)
-![Test accuracy](https://img.shields.io/badge/test%20accuracy-98.09%25-brightgreen)
+![Python](https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Accuracy](https://img.shields.io/badge/accuracy-98.09%25-brightgreen?style=for-the-badge)
+
+[Features](#-features) • [How it works](#-how-it-works) • [Results](#-results) • [Getting started](#-getting-started) • [API](#-api)
+
+| 🎯 Test accuracy | 📚 Emails in dataset | 🧪 Emails tested |
+|:---:|:---:|:---:|
+| **98.09%** | **193,852** | **38,771** |
 
 </div>
 
 ---
 
-> [!IMPORTANT]
-> The **dataset** and the **trained model** are not in this repository because they are too large.
-> Add the dataset yourself, then train the model once. See [Getting started](#-getting-started).
-
 ## ✨ Features
 
-- 🔍 Classifies email text as **Spam** or **Ham** (not spam)
-- 📊 Shows how confident the model is
-- 🌐 Simple dark-themed web page
-- ⚡ REST API built with FastAPI
-- 📓 Jupyter notebook that walks through the model step by step
+| | |
+|---|---|
+| 🔍 **Instant check** | Labels email text as **Spam** or **Ham** (not spam) |
+| 📊 **Confidence score** | Shows how sure the model is |
+| 🌙 **Clean web page** | Simple dark-themed interface |
+| ⚡ **REST API** | Built with FastAPI |
+| 📓 **Notebook** | Walks through the model step by step |
 
 ## 🧠 How it works
 
@@ -55,6 +59,10 @@ The model was trained on 155,081 emails and tested on 38,771 emails it had not s
 
 ## 📁 Project structure
 
+<details>
+<summary><b>Click to view the folder layout</b></summary>
+<br>
+
 ```text
 email-classifier/
 ├── backend/
@@ -67,13 +75,15 @@ email-classifier/
 │   ├── explore.py             # Loads and explores the data
 │   ├── train.py               # Trains and saves the model
 │   └── model.ipynb            # Notebook version
-├── data/                      # ⚠️ Not included
+├── data/                      # Add your dataset here
 │   └── spam_Emails_data.csv
-├── saved_models/              # ⚠️ Not included (created by training)
+├── saved_models/              # Created by training
 │   └── trained_model.joblib
 ├── requirements.txt
 └── README.md
 ```
+
+</details>
 
 ## 🚀 Getting started
 
@@ -149,3 +159,11 @@ Interactive API docs are available at `http://127.0.0.1:8000/docs`.
 - It only reads the text. It does not check senders, links or attachments.
 - Accuracy on your own inbox may be lower than the test score, especially for emails unlike those in the training data.
 - This is a learning project, not a replacement for a real spam filter.
+
+---
+
+<div align="center">
+
+⭐ **If you like this project, give it a star!** ⭐
+
+</div>
